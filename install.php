@@ -1,8 +1,5 @@
 <?php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$db_name = "Gabriele.Foletto.PHP-MySQL"; 
+rewire_once('dati_generali.php');
 
 $conn = mysqli_connect($host, $user, $pass);
 
