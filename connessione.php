@@ -1,5 +1,5 @@
 <?php
-    rewire_once('dati_generali.php');
+    require_once('dati_generali.php');
 
     $conn = mysqli_connect(
         $db_server,
